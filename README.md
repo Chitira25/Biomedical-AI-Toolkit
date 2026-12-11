@@ -1,4 +1,4 @@
-# Neura-Med AI Biomedical AI Toolkit
+# Biomedical AI Toolkit
 
 **A modular, production-grade MATLAB toolbox for biomedical machine learning, deep learning, and clinical decision support — built for reuse across Neura-Med AI products.**
 
@@ -10,7 +10,7 @@
 
 ## Overview
 
-The Neura-Med AI Biomedical AI Toolkit is a namespaced MATLAB package (`+neuramed`) providing reusable, tested, documented building blocks for:
+The Biomedical AI Toolkit is a namespaced MATLAB package (`+neuramed`) providing reusable, tested, documented building blocks for:
 
 - **Medical Image Analysis** — CNNs, transfer learning, augmented datastores
 - **Biomedical Signal Analysis** — feature engineering pipelines for ECG/EEG/PPG-derived features
